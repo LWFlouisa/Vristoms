@@ -1,0 +1,21 @@
+-- Negative Constraint Logic
+(ne pomme banane)
+
+-- Affirming the third entity
+(mais citrone)
+
+-- That, But That, Otherwise
+(cette pomme vert)
+(maisette pomme rouge)
+(sinon pomme vert rouge jaune)
+
+-- List Types
+(nlist pomme banane)
+
+-- Creates a list including a semi-colon and the noun itself.
+(mlist citrone)
+
+-- That, But That, Otherwise List Types
+(cette_list pomme vert)
+(maisette_list pomme rouge)
+(sinon_list pomme vert rouge jaune)

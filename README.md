@@ -1,10 +1,9 @@
-# Vristoms
-Some test scripts using Vristom as a shell scripting companion to Pasi.
+## Vristom Shell And Lisp
+Shell language is for assisting bootstrapping Vristom Lisp and presenting conlang translations.
 
-## Example
+## Ristom
 ~~~sh
 source "./lib/shell/vristom.sh"
 
-ristom "Lha lho mwa du do"
-enclg " [ Hello World ]"
+ristom "Lho lhe wo du do"
 ~~~

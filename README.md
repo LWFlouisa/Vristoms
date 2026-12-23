@@ -1,5 +1,7 @@
 ## Vristom Shell And Lisp
-Shell language is for assisting bootstrapping Vristom Lisp and presenting conlang translations.
+Short for: "Verify Ristom Formatting".
+
+Shell language is for assisting bootstrapping Vristom Lisp and presenting conlang translations, while fleshing out Pasi proper.
 
 ## Ristom
 ~~~sh
